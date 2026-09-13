@@ -16,4 +16,4 @@ var countSegments = function (s) {
 
 };
 
-console.log(countSegments(""));
+console.log(countSegments("hello world"));
