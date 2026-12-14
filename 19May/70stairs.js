@@ -8,7 +8,7 @@ var climbStairs = function (n) {
     const st = []
     st[0] = 1
     st[1] = 2
-
+//*****
 
 
     for (let i = 2; i < n; i++) {
